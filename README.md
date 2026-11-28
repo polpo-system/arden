@@ -19,6 +19,10 @@ in TOML:
                 (`https://raw.githubusercontent.com/polpo-system/<repo>/<commit>`): a commit
                 cannot move, and `[SUMS]` checks every file. `tag` is the tag of that commit,
                 the version (`v0.1.0`), for people; portia reads only the uri.
+                `tarball = true` lets portia take all files of a GitHub commit in one download
+                (codeload.github.com), for packages of many files; what is missing from it, or
+                differs from `[SUMS]`, comes file by file as before. A portia without this ignores
+                it and downloads every file.
                 A change of what a package installs is a new version: a new recipe
                 (`name-0.1.1.arden`), a new tag, new sums. A change that installs nothing
                 different (README, .gitattributes) may move the uri to the new commit with the
