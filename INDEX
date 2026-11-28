@@ -83,6 +83,8 @@ apps/ssh 0.1.0
 apps/ssh-desktop 0.1.0
 apps/telnet 0.1.1
 apps/tex 0.1.0
+apps/tex-desktop 0.1.0
+apps/tex-fonts 0.1.0
 devel/coco 0.1.2
 devel/coco-eth 0.1.0
 devel/lisp 0.1.0
