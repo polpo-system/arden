@@ -1,15 +1,15 @@
 [PACKAGE]
 name        = "tex-desktop"
 category    = "apps"
-version     = "0.1.0"
+version     = "0.1.1"
 author      = "Edward Muller, polpo"
 license     = "ETH Oberon, GPL-3"
 description = "TeXView.Open: the DVI viewer of Oberon TeX, pages of DVI files in viewers of the desktop"
 
 [REMOTE]
 type = "files"
-uri  = "https://raw.githubusercontent.com/polpo-system/tex/391d064a02571e519468b958cd819c5236df1839"
-tag  = "v0.2.0"
+uri  = "https://raw.githubusercontent.com/polpo-system/tex/fa8317aeaef66834df9c77e49e81359147e2c824"
+tag  = "v0.4.0"
 tarball = true
 
 [DEPS]
@@ -34,8 +34,8 @@ display = true
 [SUMS]
 src/TeXViewAdmin.Mod = "sha256:d9712e16ef35d3c74bf5e23632076195656f06168c40be7ab07d6faed95712c9"
 src/TeXViewPK.Mod = "sha256:c649838bf190a428539e0ce6010c3ef318bdf40fa11daa1e9da65f7ccb5dc3c3"
-src/TeXView.Mod = "sha256:e0a181e8a377462e56388fb196a7ef63397ff03e316aab7c35b917afb8ae9fcd"
-tools/TeXView.Tool = "sha256:cb8b0a964e3f54122bf3ada6e406b512946a03bc1e0eb89c8b9354c8f9e0f0c5"
+src/TeXView.Mod = "sha256:22eb326b8ee87bb447a1862fa59c36776fc8fcec5d8ffe918a6e7106c399972c"
+tools/TeXView.Tool = "sha256:5170a997a8e70195cb61b15df56a67ab6ceeb70a55d05427ac4e30c7de37522a"
 test/TeXViewTest.Mod = "sha256:a50ab0a793b42425bb3c6cb340467e79752a242b5490fb4335b2c7efb4798f14"
 test/zqplain.ref = "sha256:288e1e50da0da824cb3275156e7a846c752fb61a7d937191ce0e4631fd9cb232"
 test/zqlatex.ref = "sha256:dcc1b03ba6f18db02cdc09f940c6226091e1ecea729ffdb03dc4d2e874b5db96"
