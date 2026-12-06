@@ -1,0 +1,45 @@
+[PACKAGE]
+name        = "gadgets-games-murmel"
+category    = "games"
+version     = "0.1.0"
+author      = "Frank Hrebabetzky, polpo"
+license     = "none stated, GPL-3"
+description = "Murmel: peg solitaire on the English board with a solver (Frank Hrebabetzky)"
+
+[REMOTE]
+type = "files"
+uri  = "https://raw.githubusercontent.com/polpo-system/gadgets-games-murmel/1c6ec9e88682c6d4f787a546133c3579bb7684d5"
+tag  = "v0.1.0"
+
+[DEPS]
+gadgets = "0.1.0"
+gadgets-rembrandt = "0.1.0"
+sound = "0.1.0"
+
+[MODULES]
+all = ["/2 src/BTasks.Mod", "/2 src/SoundLS.Mod", "/2 src/Game1.Mod", "/2 src/Murmel.Mod", "/2 src/MurmelGad.Mod"]
+
+# path in the repository, or path=destination in the polpo root
+[FILES]
+all = ["share/Murmel.Panel=share/Murmel.Panel", "share/Murmel.Text=share/Murmel.Text", "tools/Murmel.Tool=tools/Murmel.Tool", "test/MurmelTest.Mod", "README.md", "LICENSE"]
+
+# the tests need the desktop (DISPLAY set; an Xvnc will do)
+[TESTS]
+copy = ["test/MurmelTest.Mod"]
+cmds = ["$compile MurmelTest.Mod", "MurmelTest.Run"]
+ok   = ["MurmelTest: 16 checks, 0 failed"]
+bad  = ["TRAP", "  err ", "FAIL"]
+display = true
+
+[SUMS]
+src/BTasks.Mod = "sha256:4126a09311e4161d6f50ea95566327e04e82149e3bfd3321043f41adffae0edc"
+src/SoundLS.Mod = "sha256:004622a1161abe022babfcb43193c17e6c87c69646d07a4d25c5f380439cd68d"
+src/Game1.Mod = "sha256:af3c29302195bd019ea1855a8b7ce2836a4a89ae0e94f4457f9c39f761d6e9d6"
+src/Murmel.Mod = "sha256:7c276923bed91609d6869ea3b60a0be440e4db8a72979fe97456067ecfa19d96"
+src/MurmelGad.Mod = "sha256:8b09b83ccc73d96d5e837fcd4458096dbc5ef711b0f3900011010160ebec798c"
+share/Murmel.Panel = "sha256:e24132be59e81adbcefc25fb7330d566d6c3d2413eb8e406c1625d6efa69d5cd"
+share/Murmel.Text = "sha256:232e67f0b288ebda82cfe3902e5b7833b265612d388f1e9998032fb2e0d0682a"
+tools/Murmel.Tool = "sha256:9773d00521a5595b63928caad5fc87f827b72023ff10af71895b2f3289d79aff"
+test/MurmelTest.Mod = "sha256:3501f8f9d3031541769d6345975a74ef50a801c50f0155288d4487fbaf55a1af"
+README.md = "sha256:4dd04ea8350e5ab4a34c9abf0052aa586c7cb97962e36c459881de67ec40b804"
+LICENSE = "sha256:3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
