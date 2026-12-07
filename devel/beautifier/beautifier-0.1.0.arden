@@ -1,0 +1,37 @@
+[PACKAGE]
+name        = "beautifier"
+category    = "devel"
+version     = "0.1.0"
+author      = "Robert Lichtenberger, polpo"
+license     = "none stated, GPL-3"
+description = "beautifier: Oberon sources made uniform in their files, indentation, semicolons, blanks (Oberon V4, 1996)"
+
+[REMOTE]
+type = "files"
+uri  = "https://raw.githubusercontent.com/polpo-system/beautifier/817d17fc52f496ba58be8f726f9ef466f0056f2d"
+tag  = "v0.1.0"
+
+[DEPS]
+console = "0.1.0"
+
+[MODULES]
+all = ["src/Beautifier0.Mod", "src/beautifier.Mod"]
+
+# path in the repository, or path=destination in the polpo root
+[FILES]
+all = ["tools/Beautifier.Tool=tools/Beautifier.Tool", "share/Beautifier.Text=share/Beautifier.Text", "test/BeautifierTest.Mod", "README.md", "LICENSE"]
+
+[TESTS]
+copy = ["test/BeautifierTest.Mod"]
+cmds = ["$compile BeautifierTest.Mod", "BeautifierTest.Run"]
+ok   = ["BeautifierTest: 18 checks, 0 failed"]
+bad  = ["TRAP", "  err ", "FAIL"]
+
+[SUMS]
+src/Beautifier0.Mod = "sha256:22d6aaab3fe4886ff8407e9370a67af5e9a5cc6470008083e3794aeae5c85598"
+src/beautifier.Mod = "sha256:6540efb9c60187efc88155168ff7bdc940d56797d20b88ffc17bbc3a54f9f528"
+tools/Beautifier.Tool = "sha256:43269aaafc6c870082b9c0e948769deb8fba16892b1be415757f44138ad400d2"
+share/Beautifier.Text = "sha256:fdb444538b95b36be1abd1941ded646beffe0d2278018b8b839b9f11ae29ebd3"
+test/BeautifierTest.Mod = "sha256:39d8e5b9bfa54ed38080ade2ba3b64084f842ad2516188a077269501f65f6ce2"
+README.md = "sha256:e666b504cdb5d67a4774deb4c0121971aa435ec372c7ed349ae6976aa6ed9458"
+LICENSE = "sha256:3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"

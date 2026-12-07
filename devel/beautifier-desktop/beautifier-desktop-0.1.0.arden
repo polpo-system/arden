@@ -1,0 +1,33 @@
+[PACKAGE]
+name        = "beautifier-desktop"
+category    = "devel"
+version     = "0.1.0"
+author      = "Robert Lichtenberger, polpo"
+license     = "none stated, GPL-3"
+description = "Beautifier.Format, Beautify ... * | ^ | name: the Beautifier on sources in viewers of the desktop"
+
+[REMOTE]
+type = "files"
+uri  = "https://raw.githubusercontent.com/polpo-system/beautifier/817d17fc52f496ba58be8f726f9ef466f0056f2d"
+tag  = "v0.1.0"
+
+[DEPS]
+beautifier = "0.1.0"
+desktop = "0.1.0"
+
+[MODULES]
+all = ["src/Beautifier.Mod"]
+
+# path in the repository, or path=destination in the polpo root
+[FILES]
+all = ["test/BeautifierDesktopTest.Mod"]
+
+[TESTS]
+copy = ["test/BeautifierDesktopTest.Mod"]
+cmds = ["$compile BeautifierDesktopTest.Mod", "BeautifierDesktopTest.Run"]
+ok   = ["BeautifierDesktopTest: 2 checks, 0 failed"]
+bad  = ["TRAP", "  err ", "FAIL"]
+
+[SUMS]
+src/Beautifier.Mod = "sha256:d9f977fef39516015cda4d23e06944fe76a18da9e234f63648018f97f2eee8f7"
+test/BeautifierDesktopTest.Mod = "sha256:ee04caeac48117f6a387194cb01d61843cd6008d7ff361c78b00c41eee01b200"
