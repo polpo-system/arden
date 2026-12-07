@@ -1,0 +1,42 @@
+[PACKAGE]
+name        = "thrust"
+category    = "games"
+version     = "0.1.0"
+author      = "Alexander Kirchner, polpo"
+license     = "free (the author's terms), GPL-3"
+description = "Thrust 0.5: a ship fetches a ball out of a cave, after the game of 1986 (Alexander Kirchner, Atari ST)"
+
+[REMOTE]
+type = "files"
+uri  = "https://raw.githubusercontent.com/polpo-system/thrust/0883de63fb18f001a047cb40509be5a2a93276ab"
+tag  = "v0.1.0"
+
+[DEPS]
+desktop = "0.1.0"
+randomnumbers = "0.1.0"
+voc-compat = "0.1.0"
+
+[MODULES]
+all = ["src/GemImage.Mod", "/2 src/Thrust.Mod"]
+
+# path in the repository, or path=destination in the polpo root
+[FILES]
+all = ["share/thrust/level1.lev=share/thrust/level1.lev", "share/thrust/grafik1.img=share/thrust/grafik1.img", "tools/Thrust.Tool=tools/Thrust.Tool", "test/ThrustTest.Mod", "README.md", "LICENSE"]
+
+# the tests need the desktop (DISPLAY set; an Xvnc will do)
+[TESTS]
+copy = ["test/ThrustTest.Mod"]
+cmds = ["$compile ThrustTest.Mod", "ThrustTest.Run"]
+ok   = ["ThrustTest: 7 checks, 0 failed"]
+bad  = ["TRAP", "  err ", "FAIL"]
+display = true
+
+[SUMS]
+src/GemImage.Mod = "sha256:fd15da6bf14cc1bf2173897104ddbe97731c7dd69b24a193f0782655925fd0c9"
+src/Thrust.Mod = "sha256:68de975e50afa6589baf280d2b1fe07b38acc72726540c19b76677f63559b1cf"
+share/thrust/level1.lev = "sha256:1c1a99d459b6c61184bf0bc5fefcf7eda675bdecab68c2c483e2c5fae66e0ff1"
+share/thrust/grafik1.img = "sha256:cbfdc78eba85c4d04b17508eccb7f15035ce84f4ad991271d2e5f59db30dd321"
+tools/Thrust.Tool = "sha256:dc90f818cad31186a4121e7efecc2172f535cd115e5cb8bcb8ff4cc567c29cd7"
+test/ThrustTest.Mod = "sha256:b374cf1af5bea3df342be88f742a0939d1f1c783966d544e43c5769398c402f6"
+README.md = "sha256:ff7c615b736d30c285d657e923adeab894b0e8345744277a89692224fcfe8575"
+LICENSE = "sha256:3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
