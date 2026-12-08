@@ -8,6 +8,7 @@ system/portia 0.1.0
 devel/polpo-tools 0.1.0
 devel/program 0.1.0
 lib/voc-compat 0.1.0
+lib/coroutines 0.1.0
 lib/zlib 0.1.0
 apps/gzip 0.1.0
 apps/tar 0.1.0
@@ -131,7 +132,7 @@ gadgets/gadgets-leonardo 0.1.0
 gadgets/gadgets-mime 0.1.0
 gadgets/gadgets-nettools 0.1.0
 gadgets/gadgets-objexplorer 0.1.0
-gadgets/gadgets-otsim 0.1.0
+gadgets/gadgets-otsim 0.1.1
 gadgets/gadgets-outlines 0.1.0
 gadgets/gadgets-pictures 0.1.0
 gadgets/gadgets-ppm 0.1.0

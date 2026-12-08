@@ -73,6 +73,12 @@ description = "Platform and Args with the interfaces of voc, for the modules sha
 deps        = ["console"]
 match       = ["src/cli/Platform.Mod", "src/cli/Args.Mod"]
 
+[coroutines]
+category    = "lib"
+description = "Coroutines of Native Oberon on all ports: procedures with stacks of their own that hand control to each other"
+deps        = ["core"]
+match       = ["src/cli/Coroutines.Mod", "Coroutines0"]
+
 [zlib]
 category    = "lib"
 description = "the zlib of ETH Oberon: deflate and inflate, readers and writers"

@@ -1,0 +1,26 @@
+[PACKAGE]
+name        = "coroutines"
+category    = "lib"
+version     = "0.1.0"
+author      = "polpo"
+license     = "GPL-3"
+description = "Coroutines of Native Oberon on all ports: procedures with stacks of their own that hand control to each other"
+
+[REMOTE]
+type = "git"
+uri  = "https://raw.githubusercontent.com/polpo-system/polpo/main"
+tag  = "main"
+
+[DEPS]
+core = "0.1.0"
+
+[MODULES]
+all = ["src/cli/Coroutines.Mod"]
+x86 = ["src/cli/x86/Coroutines0.Mod"]
+arm = ["src/cli/arm/Coroutines0.Mod"]
+riscv = ["src/cli/riscv/Coroutines0.Mod"]
+mips = ["src/cli/mips/Coroutines0.Mod"]
+armv7 = ["src/cli/armv7/Coroutines0.Mod"]
+mipsbe = ["src/cli/mips/Coroutines0.Mod"]
+ppc = ["src/cli/ppc/Coroutines0.Mod"]
+m68k = ["src/cli/m68k/Coroutines0.Mod"]
