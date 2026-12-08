@@ -9,6 +9,7 @@ devel/polpo-tools 0.1.0
 devel/program 0.1.0
 lib/voc-compat 0.1.0
 lib/coroutines 0.1.0
+lib/channels 0.1.0
 lib/zlib 0.1.0
 apps/gzip 0.1.0
 apps/tar 0.1.0

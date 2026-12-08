@@ -1,0 +1,19 @@
+[PACKAGE]
+name        = "channels"
+category    = "lib"
+version     = "0.1.0"
+author      = "polpo"
+license     = "GPL-3"
+description = "channels between coroutines, as in Go: tasks, Send and Receive, Close, Select, Sleep, waiting for file descriptors"
+
+[REMOTE]
+type = "git"
+uri  = "https://raw.githubusercontent.com/polpo-system/polpo/main"
+tag  = "main"
+
+[DEPS]
+coroutines = "0.1.0"
+console-base = "0.1.0"
+
+[MODULES]
+all = ["src/cli/Channels.Mod"]

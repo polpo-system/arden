@@ -79,6 +79,12 @@ description = "Coroutines of Native Oberon on all ports: procedures with stacks 
 deps        = ["core"]
 match       = ["src/cli/Coroutines.Mod", "Coroutines0"]
 
+[channels]
+category    = "lib"
+description = "channels between coroutines, as in Go: tasks, Send and Receive, Close, Select, Sleep, waiting for file descriptors"
+deps        = ["coroutines", "console-base"]
+match       = ["src/cli/Channels.Mod"]
+
 [zlib]
 category    = "lib"
 description = "the zlib of ETH Oberon: deflate and inflate, readers and writers"
