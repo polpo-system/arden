@@ -1,0 +1,18 @@
+[PACKAGE]
+name        = "pipes"
+category    = "lib"
+version     = "0.1.0"
+author      = "polpo"
+license     = "GPL-3"
+description = "channels between loksh processes over pipes: processes made with fork, links over the standard input and output"
+
+[REMOTE]
+type = "git"
+uri  = "https://raw.githubusercontent.com/polpo-system/polpo/main"
+tag  = "main"
+
+[DEPS]
+channels = "0.1.0"
+
+[MODULES]
+all = ["src/cli/Pipes.Mod"]

@@ -85,6 +85,12 @@ description = "channels between coroutines, as in Go: tasks, Send and Receive, C
 deps        = ["coroutines", "console-base"]
 match       = ["src/cli/Channels.Mod"]
 
+[pipes]
+category    = "lib"
+description = "channels between loksh processes over pipes: processes made with fork, links over the standard input and output"
+deps        = ["channels"]
+match       = ["src/cli/Pipes.Mod"]
+
 [zlib]
 category    = "lib"
 description = "the zlib of ETH Oberon: deflate and inflate, readers and writers"
