@@ -1,0 +1,41 @@
+[PACKAGE]
+name        = "project-oberon-demos"
+category    = "apps"
+version     = "0.1.0"
+author      = "Niklaus Wirth, polpo"
+license     = "Project Oberon (permissive), GPL-3"
+description = "Stars and Sierpinski of Project Oberon 2013 (Niklaus Wirth), and the stars on coroutines (CoStars)"
+
+[REMOTE]
+type = "files"
+uri  = "https://raw.githubusercontent.com/polpo-system/project-oberon-demos/600a7d5668a9d8a81fbe8adf078da1cdba63eb07"
+tag  = "v0.1.0"
+
+[DEPS]
+desktop = "0.1.0"
+channels = "0.1.0"
+
+[MODULES]
+all = ["src/Stars.Mod", "src/Sierpinski.Mod", "src/CoStars.Mod"]
+
+# path in the repository, or path=destination in the polpo root
+[FILES]
+all = ["tools/ProjectOberon.Tool=tools/ProjectOberon.Tool", "test/DemosTest.Mod", "README.md", "LICENSE", "LICENSE.ProjectOberon"]
+
+# the tests need the desktop (DISPLAY set; an Xvnc will do)
+[TESTS]
+copy = ["test/DemosTest.Mod"]
+cmds = ["$compile DemosTest.Mod", "DemosTest.Run"]
+ok   = ["DemosTest: 11 checks, 0 failed"]
+bad  = ["TRAP", "  err ", "FAIL"]
+display = true
+
+[SUMS]
+src/Stars.Mod = "sha256:8af3db78a15c0bdecc5c48551e68e5763cdc014d36c8597cb1d75ed6fe78106c"
+src/Sierpinski.Mod = "sha256:73dce83baa607ac882578bc33658e7c2bae4b0ff6f2bb39d7a14ec09fa0116bb"
+src/CoStars.Mod = "sha256:2d00c680b7652e93feb85868831408ec1a935cbf7b6bdf9de943b0d00921d363"
+tools/ProjectOberon.Tool = "sha256:4545220816062974d36a40829aaf6aa1cb9e7c77a08e96575aa063fd79e2a69e"
+test/DemosTest.Mod = "sha256:dad058f22db5a0d10c70c0973f2e0c465052aed7754d30438a056b00b2f1979f"
+README.md = "sha256:5fe3103462b1a85105ada95049d06d39094748f1f41f7793ba2758a89705890b"
+LICENSE = "sha256:3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+LICENSE.ProjectOberon = "sha256:bc02a6d2d9a7859700b7905de946fef0bbf0078c6497a53cf275b0919009592b"

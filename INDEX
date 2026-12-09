@@ -74,6 +74,7 @@ apps/draw 0.1.1
 apps/ifs 0.1.0
 apps/irc-bot 0.1.0
 apps/iris 0.1.2
+apps/project-oberon-demos 0.1.0
 apps/savescreen 0.1.1
 apps/savescreen-decay 0.1.1
 apps/savescreen-life 0.1.1
