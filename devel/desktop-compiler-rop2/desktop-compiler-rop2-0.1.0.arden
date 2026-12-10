@@ -49,3 +49,8 @@ m68k = [
   "src/desktop/m68k/KDecoder.Mod",
   "src/desktop/rop2/RBrowser.Mod",
 ]
+riscv64 = [
+  "src/desktop/rop2/RCompiler.Mod",
+  "src/desktop/riscv/VDecoder.Mod",
+  "src/desktop/rop2/RBrowser.Mod",
+]

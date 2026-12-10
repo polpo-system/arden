@@ -159,3 +159,21 @@ m68k = [
   "src/lib/ooc/URISchemeMemory.Mod",
   "src/lib/ooc/URISchemeMailTo.Mod",
 ]
+riscv64 = [
+  "src/lib/ooc/URICharClass.Mod",
+  "src/lib/ooc/URIString.Mod",
+  "src/lib/ooc/URIError.Mod",
+  "src/lib/ooc/URI.Mod",
+  "src/lib/ooc/URIAuthorityUnparsed.Mod",
+  "src/lib/ooc/URIQueryUnparsed.Mod",
+  "src/lib/ooc/URIAuthorityRegistryBased.Mod",
+  "src/lib/ooc/URIAuthorityServerBased.Mod",
+  "src/lib/ooc/URIFragmentUnparsed.Mod",
+  "src/lib/ooc/URISchemeHierarchical.Mod",
+  "src/lib/ooc/URISchemeOpaque.Mod",
+  "src/lib/ooc/URISchemeCurrentDoc.Mod",
+  "src/lib/ooc/URIParser.Mod",
+  "src/lib/ooc/URISchemeFile.Mod",
+  "src/lib/ooc/URISchemeMemory.Mod",
+  "src/lib/ooc/URISchemeMailTo.Mod",
+]

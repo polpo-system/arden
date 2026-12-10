@@ -15,6 +15,7 @@ files.arm = ["bin/arm/loksh"]
 files.riscv = ["bin/riscv/loksh"]
 files.mips = ["bin/mips/loksh"]
 files.armv7 = ["bin/armv7/loksh"]
+files.riscv64 = ["bin/riscv64/loksh"]
 
 [console-base]
 category    = "system"
@@ -353,6 +354,13 @@ description = "the RISC-V back end of ROP2"
 deps        = ["compiler-rop2"]
 match       = ["src/cli/riscv/"]
 files.all = ["tools/riscv.Tool"]
+
+[compiler-riscv64]
+category    = "devel"
+description = "the RISC-V back end of ROP2 for RV64 (64-bit instructions, 32-bit addresses)"
+deps        = ["compiler-riscv"]
+match       = ["src/cli/riscv64/"]
+files.all = ["tools/riscv64.Tool"]
 
 [compiler-mips]
 category    = "devel"

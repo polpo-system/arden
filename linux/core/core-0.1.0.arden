@@ -58,6 +58,11 @@ m68k = [
   "src/cli/rop2/Modules0.Mod",
   "src/cli/m68k/Linux0.Mod",
 ]
+riscv64 = [
+  "src/cli/rop2/Kernel.Mod",
+  "src/cli/rop2/Modules0.Mod",
+  "src/cli/riscv64/Linux0.Mod",
+]
 
 [BUILD]
 x86 = [
@@ -92,6 +97,10 @@ m68k = [
   "rlinker.Link /k bin/m68k/loksh.new Linux0 Kernel Root Modules0 loksh",
   "mv bin/m68k/loksh.new bin/m68k/loksh",
 ]
+riscv64 = [
+  "rlinker.Link /v64 bin/riscv64/loksh.new Linux0 Kernel Root Modules0 loksh",
+  "mv bin/riscv64/loksh.new bin/riscv64/loksh",
+]
 
 [FILES]
 x86 = ["bin/x86/loksh"]
@@ -99,3 +108,4 @@ arm = ["bin/arm/loksh"]
 riscv = ["bin/riscv/loksh"]
 mips = ["bin/mips/loksh"]
 armv7 = ["bin/armv7/loksh"]
+riscv64 = ["bin/riscv64/loksh"]
