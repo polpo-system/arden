@@ -126,3 +126,15 @@ riscv64 = [
   "src/lib/ooc/BinaryRider.Mod",
   "src/lib/ooc/Filenames.Mod",
 ]
+aarch64 = [
+  "src/lib/ooc/Msg.Mod",
+  "src/lib/ooc/Channel.Mod",
+  "src/lib/ooc/IOMemory.Mod",
+  "src/lib/ooc/FilesHost.Mod",
+  "src/lib/ooc/oocFiles.Mod",
+  "src/lib/ooc/ProgramArgsHost.Mod",
+  "src/lib/ooc/ProgramArgs.Mod",
+  "src/lib/ooc/TextRider.Mod",
+  "src/lib/ooc/BinaryRider.Mod",
+  "src/lib/ooc/Filenames.Mod",
+]
