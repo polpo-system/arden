@@ -41,6 +41,7 @@ ppc = ["src/cli/rop2/system.Mod"]
 m68k = ["src/cli/rop2/system.Mod"]
 riscv64 = ["src/cli/rop2/system.Mod"]
 aarch64 = ["src/cli/rop2/system.Mod"]
+amd64 = ["src/cli/rop2/system.Mod"]
 
 [FILES]
 all = ["Oberon.Text", "texts.md", "VERSION"]

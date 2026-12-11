@@ -68,6 +68,11 @@ aarch64 = [
   "src/cli/rop2/Modules0.Mod",
   "src/cli/aarch64/Linux0.Mod",
 ]
+amd64 = [
+  "src/cli/rop2/Kernel.Mod",
+  "src/cli/rop2/Modules0.Mod",
+  "src/cli/amd64/Linux0.Mod",
+]
 
 [BUILD]
 x86 = [
@@ -110,6 +115,10 @@ aarch64 = [
   "rlinker.Link /a64 bin/aarch64/loksh.new Linux0 Kernel Root Modules0 loksh",
   "mv bin/aarch64/loksh.new bin/aarch64/loksh",
 ]
+amd64 = [
+  "rlinker.Link /x64 bin/amd64/loksh.new Linux0 Kernel Root Modules0 loksh",
+  "mv bin/amd64/loksh.new bin/amd64/loksh",
+]
 
 [FILES]
 x86 = ["bin/x86/loksh"]
@@ -119,3 +128,4 @@ mips = ["bin/mips/loksh"]
 armv7 = ["bin/armv7/loksh"]
 riscv64 = ["bin/riscv64/loksh"]
 aarch64 = ["bin/aarch64/loksh"]
+amd64 = ["bin/amd64/loksh"]

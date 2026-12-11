@@ -17,6 +17,7 @@ files.mips = ["bin/mips/loksh"]
 files.armv7 = ["bin/armv7/loksh"]
 files.riscv64 = ["bin/riscv64/loksh"]
 files.aarch64 = ["bin/aarch64/loksh"]
+files.amd64 = ["bin/amd64/loksh"]
 
 [console-base]
 category    = "system"
@@ -369,6 +370,13 @@ description = "the AArch64 back end of ROP2 (64-bit ARM; 32-bit values and addre
 deps        = ["compiler-rop2"]
 match       = ["src/cli/aarch64/"]
 files.all = ["tools/aarch64.Tool"]
+
+[compiler-amd64]
+category    = "devel"
+description = "the x86-64 back end of ROP2 (64-bit PC; 32-bit values and addresses)"
+deps        = ["compiler-rop2"]
+match       = ["src/cli/amd64/"]
+files.all = ["tools/amd64.Tool"]
 
 [compiler-mips]
 category    = "devel"

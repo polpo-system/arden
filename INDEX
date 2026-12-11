@@ -53,6 +53,7 @@ devel/compiler-rop2 0.1.0
 devel/compiler-riscv 0.1.0
 devel/compiler-riscv64 0.1.0
 devel/compiler-aarch64 0.1.0
+devel/compiler-amd64 0.1.0
 devel/compiler-mips 0.1.0
 devel/compiler-ppc 0.1.0
 devel/compiler-m68k 0.1.0

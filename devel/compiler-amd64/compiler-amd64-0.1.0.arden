@@ -1,0 +1,34 @@
+[PACKAGE]
+name        = "compiler-amd64"
+category    = "devel"
+version     = "0.1.0"
+author      = "polpo"
+license     = "GPL-3"
+description = "the x86-64 back end of ROP2 (64-bit PC; 32-bit values and addresses)"
+
+[REMOTE]
+type = "git"
+uri  = "https://raw.githubusercontent.com/polpo-system/polpo/main"
+tag  = "main"
+
+[DEPS]
+compiler-rop2 = "0.1.0"
+
+[MODULES]
+x86 = [
+  "src/cli/amd64/YOPL.Mod",
+  "src/cli/amd64/YOPC.Mod",
+  "src/cli/amd64/YOPV.Mod",
+  "src/cli/amd64/x64compiler.Mod",
+]
+amd64 = [
+  "src/cli/amd64/YOPL.Mod",
+  "src/cli/amd64/YOPC.Mod",
+  "src/cli/amd64/YOPV.Mod",
+  "src/cli/amd64/x64compiler.Mod",
+  "src/cli/amd64/compiler.Mod",
+  "src/cli/amd64/linker.Mod",
+]
+
+[FILES]
+all = ["tools/amd64.Tool"]

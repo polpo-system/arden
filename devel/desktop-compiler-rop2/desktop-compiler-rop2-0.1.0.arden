@@ -55,3 +55,4 @@ riscv64 = [
   "src/desktop/rop2/RBrowser.Mod",
 ]
 aarch64 = ["src/desktop/rop2/RCompiler.Mod", "src/desktop/rop2/RBrowser.Mod"]
+amd64 = ["src/desktop/rop2/RCompiler.Mod", "src/desktop/rop2/RBrowser.Mod"]
