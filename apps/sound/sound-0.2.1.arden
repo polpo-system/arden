@@ -1,15 +1,15 @@
 [PACKAGE]
 name        = "sound"
 category    = "apps"
-version     = "0.2.0"
+version     = "0.2.1"
 author      = "polpo"
 license     = "GPL-3"
 description = "sound.Play, Tone, Record, Mixer: WAV and MP3 files, tones and the mixer through ALSA (else OSS), no C library; Sound0, Wave0 and MPEGAudio0 for programs"
 
 [REMOTE]
 type = "files"
-uri  = "https://raw.githubusercontent.com/polpo-system/sound/45f00ba3910b4af0998ffb047c111d39f78b3844"
-tag  = "v0.2.0"
+uri  = "https://raw.githubusercontent.com/polpo-system/sound/227e392d7e8183237e4d808434ae7df669f85941"
+tag  = "v0.2.1"
 
 [DEPS]
 console = "0.1.0"
@@ -30,7 +30,7 @@ ok   = ["SoundTest: 29 checks, 0 failed"]
 bad  = ["TRAP", "  err ", "FAIL"]
 
 [SUMS]
-src/Sound0.Mod = "sha256:5563f0d563dadaf24419f96c18c37b8bc741498501d5a275b7b23b036d7f9786"
+src/Sound0.Mod = "sha256:5c22b922d25880303d881c86f259b59c464db1615b29d2fd6f5659530d2e30ca"
 src/Wave0.Mod = "sha256:8fe4f1fcf64adfa793513afffef6833a16502eb01577b2f614e828de7264ea7e"
 src/MPEGAudio0.Mod = "sha256:c30169fd43a7eaabe17e50d3e3dc42b5526078570d9acd1f6c078fec0f971b36"
 src/sound.Mod = "sha256:c25fe37e7afbbaefcbbd2e4eec8367a781fa308eb346d01ec2055dbdd052a976"
