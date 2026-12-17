@@ -1,0 +1,18 @@
+[PACKAGE]
+name        = "crt"
+category    = "lib"
+version     = "0.1.0"
+author      = "polpo"
+license     = "GPL-3"
+description = "crt and VT100 of voc: full screen console programs, colours, the cursor, keys read at once (arrows, F1..F12)"
+
+[REMOTE]
+type = "git"
+uri  = "https://raw.githubusercontent.com/polpo-system/polpo/main"
+tag  = "main"
+
+[DEPS]
+voc-compat = "0.1.0"
+
+[MODULES]
+all = ["src/lib/terminal/VT100.Mod", "src/lib/terminal/crt.Mod"]

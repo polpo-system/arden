@@ -4,7 +4,7 @@ category    = "lib"
 version     = "0.1.0"
 author      = "polpo"
 license     = "GPL-3"
-description = "Platform and Args with the interfaces of voc, for the modules shared with voc"
+description = "Platform, Args and Heap with the interfaces of voc, for the modules shared with voc"
 
 [REMOTE]
 type = "git"
@@ -15,4 +15,4 @@ tag  = "main"
 console = "0.1.0"
 
 [MODULES]
-all = ["src/cli/Platform.Mod", "src/cli/Args.Mod"]
+all = ["src/cli/Platform.Mod", "src/cli/Args.Mod", "src/cli/Heap.Mod"]
